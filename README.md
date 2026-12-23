@@ -2,8 +2,6 @@
 
 A starting point for my Workday work: Workday Financials, Workday integrations and Workday Adaptive Planning, plus AI and machine learning on Workday data.
 
-By Krishna Singh, Solution Architect in ERP, EPM and FP&A.
-
 ## Workday Financials notes (in this repo)
 - [Worktag design](financials/worktag-design.md): required worktags, defaults, ownership and how worktags map to planning
 - [From transaction to ledger](financials/account-posting-flow.md): how spend categories, posting rules and worktags produce accounting journals
