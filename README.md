@@ -19,3 +19,7 @@ A starting point for my Workday work: Workday Financials, Workday integrations a
 ## Notes
 - No client tenants, configurations or data are included.
 - Workday is a trademark of Workday, Inc. This repo is not affiliated with Workday.
+
+## License
+
+MIT. Copyright (c) 2026 Krishna Singh. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
